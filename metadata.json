@@ -1,0 +1,8 @@
+{
+  "name": "SmartPlant AI",
+  "description": "AI-powered plant identification, health analysis, and care guide.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
